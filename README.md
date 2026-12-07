@@ -35,8 +35,6 @@
 
 ###
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://count.getloli.com/@:maurodesouz?theme=sketch-2&padding=7&scale=0.6&align=top&pixelated=1&darkmode=auto"  />
-</div>
+<img data-importer="profile-views" align="left" src="https://count.getloli.com/@:maurodesouz?theme=sketch-2&padding=7&scale=0.7&align=center&pixelated=1&darkmode=auto"  />
 
 ###

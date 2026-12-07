@@ -1,7 +1,3 @@
-<img data-importer="image" align="right" height="246" src="https://media1.tenor.com/m/qCxYWwmISjMAAAAd/lain-serial-experiments-lain.gif"  />
-
-###
-
 <h2 data-importer="text" align="left">GMP</h2>
 
 ###
@@ -11,6 +7,10 @@
 ###
 
 <h2 data-importer="text" align="left">Linguagens & Ferramentas</h2>
+
+###
+
+<img data-importer="image" align="right" height="246" src="https://media1.tenor.com/m/qCxYWwmISjMAAAAd/lain-serial-experiments-lain.gif"  />
 
 ###
 
@@ -31,6 +31,12 @@
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/fluxer/default.svg" width="52" height="40" alt="fluxer logo"  />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linktree/default.svg" width="52" height="40" alt="linktree logo"  />
+</div>
+
+###
+
+<div data-importer="profile-views" align="center">
+  <img data-importer="profile-views" src="https://count.getloli.com/@:maurodesouz?theme=sketch-2&padding=7&scale=0.6&align=top&pixelated=1&darkmode=auto"  />
 </div>
 
 ###

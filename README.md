@@ -1,16 +1,38 @@
-## Hi there 👋
+<br clear="both">
 
-<!--
-**gammpetta/gammpetta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img data-importer="image" align="right" height="205" src="https://camo.githubusercontent.com/a174cd2279af3df599d77382b8a1c0d63c42233041f45abd50bc1f9fa31717aa/68747470733a2f2f726561646d652d747970696e672d7376672e6865726f6b756170702e636f6d3f666f6e743d466972612b436f64652673697a653d3130266c657474657253706163696e673d266475726174696f6e3d313030302670617573653d3126636f6c6f723d323732354646266d756c74696c696e653d747275652677696474683d343530266865696768743d323030266c696e65733d2535422b2b2b2b302e3030303030302535442b426f6f74696e672b4c696e75782b4b65726e656c2b362e332e302d7836342e2e2e3b2535422b2b2b2b302e3030303030312535442b496e697469616c697a696e672b73797374656d2e2e2e3b2535422b2b2b2b302e3031353338342535442b4c6f6164696e672b6d6f64756c65732b2545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322545322539362539322b3130302532353b2535422b2b2b2b302e3032353638372535442b4d6f756e74696e672b726f6f742b66696c6573797374656d2e2e2e2b646f6e652e3b2535422b2b2b2b302e3033313234352535442b5374617274696e672b657373656e7469616c2b73657276696365732e2e2e3b2535422b2b2b2b302e3033353030362535442b2545322539342539432545322539342538302b4e6574776f726b696e672b696e697469616c697a65643b2535422b2b2b2b302e3033363039322535442b2545322539342539432545322539342538302b5353482b6461656d6f6e2b737461727465642b6f6e2b706f72742b32323b2535422b2b2b2b302e3033373238392535442b2545322539342539342545322539342538302b557365722b656e7669726f6e6d656e742b6c6f616465643b2535422b2b2b2b302e3034353638312535442b57656c636f6d652b746f2b436f706c616e642b4c696e75782b3b2535422b2b2b2b302e3034363030312535442b547970652b2536307374617274782536302b746f2b6c61756e63682b7468652b657870657269656e63652532432b6f722b7363726f6c6c2b746f2b636f6e74696e75652e3b75736572253430726561646d652d6f732533417e2532342b"  />
 
-Here are some ideas to get you started:
+###
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2 data-importer="text" align="left">GMP</h2>
+
+###
+
+<p data-importer="text" align="left">programador iniciante que gosta mto de python :]<br>gosto de pc e coisas assim desde pequeno e pretendo <br>evoluir nisso e me aproximar mais desse mundo de programar.<br><br>ainda irei fazer grandes projetos, aguardem :p</p>
+
+###
+
+<h2 data-importer="text" align="left">Linguagens & Ferramentas</h2>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
+</div>
+
+###
+
+<div data-importer="socials" align="left">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/fluxer/default.svg" width="52" height="40" alt="fluxer logo"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linktree/default.svg" width="52" height="40" alt="linktree logo"  />
+</div>
+
+###
